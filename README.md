@@ -42,8 +42,8 @@ Docker and running the script directly are in [Getting started](https://github.c
 
 If you want qBittorrent running somewhere other than your own machine, these can host it next to this check:
 
-- **[RapidSeedbox](https://members.rapidseedbox.com/aff.php?aff=2342)** — a managed seedbox that runs qBittorrent for you, with Jellyfin/Plex streaming.
-- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to run qBittorrent and qbittorrent-orphaned side by side; up to 20% off your first 12+ month plan (code `ZETQINFOOMAB`).
+- **[RapidSeedbox](https://members.rapidseedbox.com/aff.php?aff=2342)** — a managed seedbox that runs qBittorrent for you (pick a plan that includes qBittorrent; the entry plan offers only Transmission), with Jellyfin/Plex streaming.
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to run qBittorrent and qbittorrent-orphaned side by side; up to 20% off your first 12+ month plan (new customers, code `ZETQINFOOMAB`).
 - **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
 - More tools and discounts across GeiserX projects: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**.
 

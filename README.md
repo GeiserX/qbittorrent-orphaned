@@ -43,7 +43,7 @@ Docker and running the script directly are in [Getting started](https://github.c
 Some links below are referral links — using them supports this project at no extra cost to you.
 
 - [RapidSeedbox](https://members.rapidseedbox.com/aff.php?aff=2342): a managed seedbox, for a qBittorrent that someone else runs for you.
-- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan, for a Linux VPS to run qBittorrent and this check side by side.
+- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan (new customers), for a Linux VPS to run qBittorrent and this check side by side.
 
 Every GeiserX discount and way to help is on [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
 
